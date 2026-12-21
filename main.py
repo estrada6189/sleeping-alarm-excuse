@@ -7,7 +7,7 @@ Writes one half-asleep excuse line to entry.txt.
 import os
 from pathlib import Path
 
-LINE = "I put my phone across the room. I sleepwalked, snoozed it 3 times, and left a Post-it that says 'nice try.' I don't own Post-its."
+LINE = "Sorry, my phone was across the room. I sleepwalked, snoozed it 3 times at 6:10, left a Post-it: 'nice try.' I don't own Post-its."
 
 
 def main() -> None:
